@@ -1532,4 +1532,14 @@ select:focus {
 
   .container { padding: 0 20px; }
   .section-sub { margin-bottom: 40px; }
+  .footer-content {
+  flex-direction: column;
+  text-align: center;
+  gap: 12px;
+}
+
+.footer-links {
+  flex-wrap: wrap;
+  justify-content: center;
+}
 }
